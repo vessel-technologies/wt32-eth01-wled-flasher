@@ -1,0 +1,15 @@
+# WLED source (too large, users can clone themselves)
+WLED/
+
+# macOS
+.DS_Store
+
+# Downloaded binaries (we include our custom build)
+*.bin
+!firmware/*.bin
+
+# Old placeholder files in root
+/boot_app0.bin
+/bootloader_qio_80m.bin
+/partitions.bin
+/WLED_*.bin
